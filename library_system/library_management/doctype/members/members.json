@@ -6,9 +6,9 @@
  "engine": "InnoDB",
  "field_order": [
   "id",
-  "name1",
-  "contact",
-  "email"
+  "Name",
+  "Contact",
+  "Email"
  ],
  "fields": [
   {
@@ -17,17 +17,17 @@
    "label": "ID"
   },
   {
-   "fieldname": "name1",
+   "fieldname": "Name",
    "fieldtype": "Data",
    "label": "Name"
   },
   {
-   "fieldname": "contact",
+   "fieldname": "Contact",
    "fieldtype": "Phone",
    "label": "Contact"
   },
   {
-   "fieldname": "email",
+   "fieldname": "Email",
    "fieldtype": "Data",
    "label": "Email"
   }
