@@ -11,7 +11,8 @@
   "description",
   "isbn",
   "status",
-  "publisher"
+  "publisher",
+  "date_time"
  ],
  "fields": [
   {
@@ -55,12 +56,18 @@
    "fieldname": "publisher",
    "fieldtype": "Data",
    "label": "Publisher"
+  },
+  {
+   "fieldname": "date_time",
+   "fieldtype": "Datetime",
+   "label": "Date_Time",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-12-17 15:52:39.774672",
+ "modified": "2025-12-17 18:34:24.725694",
  "modified_by": "Administrator",
  "module": "Library-Management",
  "name": "Artical",
