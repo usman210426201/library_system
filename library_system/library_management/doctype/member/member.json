@@ -1,14 +1,18 @@
 {
  "actions": [],
  "allow_rename": 1,
- "creation": "2025-12-17 18:01:59.762642",
+ "autoname": "field:name1",
+ "creation": "2025-12-18 12:36:28.382508",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
   "id",
-  "Name",
-  "Contact",
-  "Email"
+  "name1",
+  "last_name",
+  "full_name",
+  "phone",
+  "date",
+  "address"
  ],
  "fields": [
   {
@@ -17,28 +21,46 @@
    "label": "ID"
   },
   {
-   "fieldname": "Name",
+   "fieldname": "name1",
    "fieldtype": "Data",
-   "label": "Name"
+   "label": "First_Name",
+   "unique": 1
   },
   {
-   "fieldname": "Contact",
+   "fieldname": "phone",
    "fieldtype": "Phone",
-   "label": "Contact"
+   "label": "Phone"
   },
   {
-   "fieldname": "Email",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "address",
    "fieldtype": "Data",
-   "label": "Email"
+   "label": "Address"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last_Name"
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Date",
+   "label": "Full_Name",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-12-17 18:06:13.176019",
+ "modified": "2025-12-18 12:47:30.489172",
  "modified_by": "Administrator",
  "module": "Library-Management",
- "name": "Members",
+ "name": "member",
+ "naming_rule": "By fieldname",
  "owner": "Administrator",
  "permissions": [
   {

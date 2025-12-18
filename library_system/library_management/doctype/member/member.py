@@ -5,5 +5,5 @@
 from frappe.model.document import Document
 
 
-class Members(Document):
+class member(Document):
 	pass
